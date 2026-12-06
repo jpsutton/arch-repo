@@ -7,6 +7,7 @@ One signed pacman repository for my projects' Arch Linux packages:
 | `patchbay`, `patchbayd` | [Patchbay](https://github.com/jpsutton/patchbay) |
 | `omnimark` | [Omnimark](https://github.com/jpsutton/omnimark) |
 | `nulamp` | [nulamp](https://github.com/jpsutton/nulamp) |
+| `ufr2lt-ipp` | [ufr2lt-ipp](https://github.com/jpsutton/ufr2lt-ipp) (IPP printer application for the LBP7110Cw) |
 
 It always carries each project's newest release.
 
