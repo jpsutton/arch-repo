@@ -11,6 +11,9 @@ One signed pacman repository for my projects' Arch Linux packages:
 | `metroplex3k`, `metroplex3k-tools` | [Metroplex3K](https://github.com/jpsutton/Metroplex3K) |
 | `virt-glass` | [Virt Glass](https://github.com/jpsutton/virt-glass) |
 | `exceeded` | [Exceeded](https://github.com/jpsutton/exceeded) |
+| `sevenpaint` | [SevenPaint](https://github.com/jpsutton/SevenPaint) |
+| `ufr2lt-ipp` | [ufr2lt-ipp](https://github.com/jpsutton/ufr2lt-ipp) (IPP printer application for the LBP7110Cw) |
+| `anthropic-cli` | [anthropic-cli-pkgbuild](https://github.com/jpsutton/anthropic-cli-pkgbuild) (the [Anthropic CLI](https://github.com/anthropics/anthropic-cli), `ant`) |
 | `ogle` | [ogle](https://github.com/jpsutton/ogle) |
 
 It always carries each project's newest release.
